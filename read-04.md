@@ -1,0 +1,1 @@
+i think i am starting to see some big value to the deck and card thiery.  i can see a way of using it for the pagination fetuer.
